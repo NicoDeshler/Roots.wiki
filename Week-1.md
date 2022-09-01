@@ -25,3 +25,6 @@ Software tools designed to integrate different aspects of the scientific process
 - Identifying the proper software tool that is most effective for a particular set of tasks
 - Building proficiency in a few of these integration tools
 - Improving data visualization methods and data presentation
+
+[My starting point on the path towards practicing open science effectively](.images/Open Science - Starting Point.png)
+
