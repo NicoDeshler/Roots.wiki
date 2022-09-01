@@ -1,0 +1,1 @@
+Here is where I will detail what Iv'e learned each week and demonstrate how I've put it into practice
