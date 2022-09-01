@@ -29,5 +29,6 @@ Software tools designed to integrate different aspects of the scientific process
 
 My starting point on the path towards practicing open science effectively:
 
-[[/images/OpenScience_start.jpg]]
+![](https://github.com/NicoDeshler/Roots/blob/main/Images/OpenScience_start.jpg)
+
 
