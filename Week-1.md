@@ -13,11 +13,9 @@ Open science is a research paradigm that places high-value on clarity of present
 - Version controlled software and publication
 - Establishing lab conventions
 
-The aim of open science is in part to improve the reproducibility of published work by championing transparency and accessibility. One epistemological question that I had is whether it is scientific results or scientific methods that should be reproducible? Implicitly, open science maintains that the methods should be reproducible - this is justifiable. In certain disciplines, adhering to a prescribed scientific method will generally produce consistent results. For example, in physics, results are generally reproducible (barring the obvious caveat of quantum mechanics which notoriously has probabilistic measurement outcomes) so long as the experimental methods are consistent. In contrast, equivalent experiments in climate science may deliver different results depending on when they are conducted.
+The aim of open science is in part to improve the reproducibility of published work by championing transparency and accessibility. One epistemological question that I had is whether it is scientific results or scientific methods that should be reproducible? Implicitly, open science maintains that the methods should be reproducible - this is justifiable. In certain disciplines, adhering to a prescribed scientific method will generally produce consistent results. For example, in physics, results are generally reproducible (barring the obvious caveat of quantum mechanics which notoriously has probabilistic measurement outcomes) so long as the experimental methods are consistent. In contrast, equivalent experiments in climate science may deliver different results depending on when they are conducted. In both cases, the only feature of science which we can guarantee to be reproducible is the $method$.
 
-In both cases, the only feature of science which we can guarantee to be reproducible is the $method$.
-
-Here are a few faculty/lab websites I found that I think are exemplary for illustrating open science:
+Here are a few websites I found that I think are exemplary for illustrating open science:
 - [Keenan Crane's Computer Graphics Page](https://www.cs.cmu.edu/~kmcrane/)
 - [Stanford Computational Imaging Lab](https://www.computationalimaging.org/research-overview/)
 - [Papers with Code](https://paperswithcode.com/)
