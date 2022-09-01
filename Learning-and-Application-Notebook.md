@@ -21,12 +21,13 @@ In both cases, the only feature of science which we can guarantee to be reproduc
 Here are a few faculty/lab websites I found that I think are exemplary for illustrating open science:
 - [Keenan Crane's Computer Graphics Page](https://www.cs.cmu.edu/~kmcrane/)
 - [Stanford Computational Imaging Lab](https://www.computationalimaging.org/research-overview/)
-- []
-Alongside the rise of large data sets and processing techniques are software tools that aid with 
+- [Papers with Code](https://paperswithcode.com/)
+
+Software tools designed to integrate different aspects of the scientific process (e.g. data collection/storage, data processing, writing, etc.) have grown alongside the rise of large data sets and processing techniques. Some examples include [Quarto](https://quarto.org/), [JupyterNotebook](https://jupyter.org/), []()One of the skills I hope to develop in view of open science 
 
 ## Week 2:
 (Aug. 29, Sep 1 2022)
 
-This week we discussed data science and received an introduction to github as a version-control platform.
+This week we discussed data science and received an introduction to github as a version-control platform and a means of logging our progress through the R4R program.
 
 I will be presenting the concept of open science to my lab during group meeting this week and hope to 
