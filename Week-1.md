@@ -1,4 +1,3 @@
-## Week 1: 
 (Aug. 23,25 2022)
 
 The meetings this week had two driving questions:
@@ -28,10 +27,3 @@ Software tools designed to integrate different aspects of the scientific process
 - Identifying the proper software tool that is most effective for a particular set of tasks
 - Building proficiency in a few of these integration tools
 - Improving data visualization methods and data presentation
-
-## Week 2:
-(Aug. 29, Sep 1 2022)
-
-This week we discussed data science and received an introduction to github as a version-control platform and a means of logging our progress through the R4R program.
-
-I will be presenting the concept of open science to my lab during group meeting this week and hope to 
