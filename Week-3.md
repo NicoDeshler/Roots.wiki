@@ -1,4 +1,4 @@
-9/6/2022 - 9/8/2022
+(Sep. 6 - Sep 9, 2022)
 
 The discussion topics for this week were:
 
