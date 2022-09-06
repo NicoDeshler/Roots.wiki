@@ -27,9 +27,10 @@ Interoperable:
 
 Addresses the capacity to which data can be analyzed and/or merged with similar data.
 
-1. (meta)data uses a formal, accessible, shared and broadly applicable language for knowledge representaion
-2. (meta)data use vocabulaires that follow FAIR principles
+1. (meta)data uses a formal, accessible, shared and broadly applicable language for knowledge representation
+2. (meta)data use vocabularies that follow FAIR principles
 3. (meta)data include qualified references to other (meta)data
+
 
 
 Re-Usable:
@@ -38,3 +39,12 @@ Re-Usable:
 2. (meta)data are released with a clear and accessible data usage license
 3. (meta)data are associated with their provenance
 4. (meta)data meet domain-relevance community standards
+
+
+
+[FAIR Principles](https://www.go-fair.org/fair-principles/)
+[FAIR self-assessment](https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/)
+[UA Lib Data-Management Resource Page](https://data.library.arizona.edu/data-management)
+
+TODO:
+- Create a data management plan (how you will document, organize, and share data)
