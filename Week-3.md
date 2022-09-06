@@ -1,0 +1,40 @@
+9/6/2022 - 9/8/2022
+
+The discussion topics for this week were:
+
+1) FAIR data management
+2) 
+
+
+FAIR is an acronym for Findable, Accessible, Interoperable, and Reusable. Each of these terms form a principle of the FAIR data paradigm.
+
+Findable:
+
+There are metadata tools that allow us to describe the details of a dataset, make the dataset searchable/navigable, and links to the data itself.
+
+1. (meta)data are assigned a globally unique and persistent identifier (e.g. a doi = digital object identifier, ark = archival research key)
+2. data are described with rich metdata
+3. (meta)data clearly and explicitly specify the data identifier
+4. metadata are registered or indexed in a searchable resources (scholarly research databases)
+
+Accessible:
+1. metadata are retrievable by their identifier using standardized communications protocols
+2. the protocol is open, free, and universally implementable (e.g. http, ftp, smtp)
+3. the protocol allows for an authentication and authorization procedure
+4. metadata are accessible even when the data are no longer available 
+
+Interoperable:
+
+Addresses the capacity to which data can be analyzed and/or merged with similar data.
+
+1. (meta)data uses a formal, accessible, shared and broadly applicable language for knowledge representaion
+2. (meta)data use vocabulaires that follow FAIR principles
+3. (meta)data include qualified references to other (meta)data
+
+
+Re-Usable:
+
+1. (meta)data have a plurality of accurate and relevant attributes
+2. (meta)data are released with a clear and accessible data usage license
+3. (meta)data are associated with their provenance
+4. (meta)data meet domain-relevance community standards
