@@ -1,14 +1,14 @@
 (Sep. 6 - Sep 9, 2022)
 
-The discussion topics for this week were:
+The learning topics for this week were:
 
-1) FAIR data management
-2) 
+1. FAIR data management
+2. FOSS 2022 workshop
 
-
+## FAIR Data
 FAIR is an acronym for Findable, Accessible, Interoperable, and Reusable. Each of these terms form a principle of the FAIR data paradigm.
 
-Findable:
+### Findable:
 
 There are metadata tools that allow us to describe the details of a dataset, make the dataset searchable/navigable, and links to the data itself.
 
@@ -17,13 +17,13 @@ There are metadata tools that allow us to describe the details of a dataset, mak
 3. (meta)data clearly and explicitly specify the data identifier
 4. metadata are registered or indexed in a searchable resources (scholarly research databases)
 
-Accessible:
+### Accessible:
 1. metadata are retrievable by their identifier using standardized communications protocols
 2. the protocol is open, free, and universally implementable (e.g. http, ftp, smtp)
 3. the protocol allows for an authentication and authorization procedure
 4. metadata are accessible even when the data are no longer available 
 
-Interoperable:
+### Interoperable:
 
 Addresses the capacity to which data can be analyzed and/or merged with similar data.
 
@@ -31,9 +31,7 @@ Addresses the capacity to which data can be analyzed and/or merged with similar 
 2. (meta)data use vocabularies that follow FAIR principles
 3. (meta)data include qualified references to other (meta)data
 
-
-
-Re-Usable:
+### Re-Usable:
 
 1. (meta)data have a plurality of accurate and relevant attributes
 2. (meta)data are released with a clear and accessible data usage license
@@ -41,10 +39,15 @@ Re-Usable:
 4. (meta)data meet domain-relevance community standards
 
 
-
+### Some Useful Resources:
 [FAIR Principles](https://www.go-fair.org/fair-principles/)
+
 [FAIR self-assessment](https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/)
+
 [UA Lib Data-Management Resource Page](https://data.library.arizona.edu/data-management)
 
-TODO:
-- Create a data management plan (how you will document, organize, and share data)
+This week I will be creating a data management plan to share with my research group. This plan will detail the standards for file/folder naming and organization, data sharing rights/privileges, data publication methods and identification, methods for data mergers and pulling. Each of these standards will be developed in pursuit of the FAIR data principles.
+
+
+## FOSS Workshop
+
