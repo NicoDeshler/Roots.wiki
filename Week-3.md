@@ -51,3 +51,5 @@ This week I will be creating a data management plan to share with my research gr
 
 ## FOSS Workshop
 
+ Ethics dumping and helicopter science are issues that have violated local customs, resources, and values of communities associated with the research (e.g. misuse of community data, destruction of natural environment, etc.)
+
