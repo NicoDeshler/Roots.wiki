@@ -51,11 +51,13 @@ This week I will be creating a data management plan to share with my research gr
 
 ## FOSS Workshop
 
- Ethics dumping and helicopter science are issues that have violated local customs, resources, and values of communities associated with the research (e.g. misuse of community data, destruction of natural environment, etc.).
+We had the good fortune of listenting to a talk by Lydia Jennings on [ethics dumping](https://en.wikipedia.org/wiki/Ethics_dumping#:~:text=Ethics%20dumping%20is%20a%20concept,income%20to%20lower%2Dincome%20settings.) and [helicopter science](https://en.wikipedia.org/wiki/Neo-colonial_science#:~:text=Neo%2Dcolonial%20research%20or%20neo,the%20data%20and%20samples%2C%20and). These issues have violated local customs, resources, and values of communities connected to the research (e.g. misuse of community data, destruction of natural environment, etc.).
 
 Data sovereignty and data governance are fields that seek to develop legislation and public discourse that prevent ethics dumping and helicopter science.
 
 FAIR Data and CARE Data are a powerful combinations of principles for data stewardship in an equitable fashion.
+
+Citizen science is a research paradigm in which the local community is involved/engaged in the data collection process and has a vested interest in the results of the study.
 
 CARE = (Collective Benefit, Authority to Control, Responsibility, and Ethics)
 
@@ -63,3 +65,5 @@ LocalContexts
 localcontext.org --> Metadata enriching platform
 [Paper on CARE principles](https://datascience.codata.org/articles/10.5334/dsj-2020-043/)
 
+
+Coded Bias (film on how algorithm development and bias are related)
