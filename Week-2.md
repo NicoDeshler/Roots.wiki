@@ -21,3 +21,5 @@ This week I intend to present the concept of open science to my lab during group
 - a thorough README.md exits that describes how to get the project code running
 - Wiki pages are built out that walk through the background, theory, and results pertaining to the research project
 - links to pre-prints/publications of the associated research paper are readily available
+
+The powerpoint can be downloaded from this repository [here](https://github.com/NicoDeshler/Roots/blob/main/Open%20Science%20and%20the%20I2SL%20Webpage.pptx).
