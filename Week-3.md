@@ -1,4 +1,4 @@
-(Sep. 6 - Sep 9. 2022)
+(Sep. 6 - Sep. 9 2022)
 
 The learning topics for this week were:
 
