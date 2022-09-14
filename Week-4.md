@@ -8,3 +8,7 @@ Topics for this week
 Cyverse = online resource for data storage, data labelling, data analysis tools
 Use containers (Docker)
 
+
+# Updates
+- I presented on open science at my lab group meeting and we've agreed it is a worthwhile pursuit. I will be spearheading the initiative to get our
+
