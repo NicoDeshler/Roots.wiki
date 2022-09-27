@@ -8,4 +8,4 @@ Research Object:
 - goal is to reproduce the paper
 - run the analyses on th efly
 
-(Research Objects)[https://www.researchobject.org/overview/]
+[Research Object](https://www.researchobject.org/overview/)
