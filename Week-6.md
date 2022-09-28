@@ -9,3 +9,8 @@ Research Object:
 - run the analyses on th efly
 
 [Research Object](https://www.researchobject.org/overview/)
+
+FOSS project ideas:
+- Get lab github page made (All projects have dedicated repositories, build out on-boarding repository)
+- Convert super-resolution imaging algorithm (currently written in Matlab) to Python (open source programming language that is pretty universal
+- Make a JupyterNotebook markdown script that pairs theory with the script execution
