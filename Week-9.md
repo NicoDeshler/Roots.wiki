@@ -22,3 +22,9 @@ Useful OpenSource Website publishing platforms
 *Long Term Goals:* 
 - 
 
+
+# Progress Updates:
+- Explored MkDocs worksflow for setting up a lab onboarding site (I may simply make this a page on the lab website though)
+- Downloaded greenelab web template for setting up lab page
+
+-
