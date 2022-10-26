@@ -1,6 +1,6 @@
 Oct 25-27
 
-###Progress Updates:
+### Progress Updates:
 - Identified a [lab template](https://github.com/greenelab/lab-website-template) that offers a github clone
 
 *Short Term Goals:*
@@ -11,6 +11,10 @@ Oct 25-27
 - - README.md
 - - Lab math conventions
 - - Setup
+
+Useful OpenSource Website publishing platforms
+- [Netlify](https://the-turing-way.netlify.app/welcome)
+- [MkDocs](https://www.mkdocs.org/getting-started/)
 
 *Mid Term Goals:*
 - 
