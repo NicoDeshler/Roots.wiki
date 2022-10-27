@@ -27,4 +27,6 @@ Useful OpenSource Website publishing platforms
 - Explored MkDocs worksflow for setting up a lab onboarding site (I may simply make this a page on the lab website though)
 - Downloaded greenelab web template for setting up lab page
 
--
+# Technical Challenges:
+- Have to rename baseurl in `config.yaml` file
+- Have to change source directory on github repo to 'docs/' rather than 'root/' even though there is no 'docs/' directory in the filestructure. 
