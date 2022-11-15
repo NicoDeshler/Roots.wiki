@@ -1,3 +1,3 @@
 This week I wrote up the [onboarding](https://github.com/I2SL/Onboarding) lessons for our group. As part of the onboarding process, new members demonstrate their proficiency in a hands-on way by contributing to different lab repositories. For instance, learn to work with git by creating, committing, and editing their member profiles to the lab webpage repository. In this way, the onboarding process ties itself to the maintenance of the lab page.
 
-Next group meeting I will be releasing these tools and demonstrating how lab members can access them.
+Next group meeting I will be releasing these tools and demonstrating how lab members can access them. I will also be adding my research repository to the lab's organization account. It will be the first example of a research repository hosted by our lab. As such I will be cleaning it up to make it an example to future repositories.
