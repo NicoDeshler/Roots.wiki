@@ -1,0 +1,2 @@
+This week I wrote up the [onboarding]() lessons for our group. As part of the onboarding process, new members demonstrate their proficiency in a hands-on way by contributing to different lab repositories. For instance, the members demonstrate their knowledge of git by creating, committing, and editing their member profiles to the lab webpage. In this way, the onboarding process ties itself to the labpage maintenance.
+ 
